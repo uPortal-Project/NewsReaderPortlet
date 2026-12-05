@@ -419,8 +419,10 @@
             <scope>test</scope>
         </dependency>
         <!-- Hibernate needs the next four jars to build a session factory and run a
-             query.  uPortal-spring 5.17.5 brought them along.  5.17.9 doesn't, and without
-             them the portlet doesn't start. -->
+             query.  The hibernate-core 3.6.10.Final-atlassian-4 POM in the Mulesoft
+             repository declares no dependencies, so Maven doesn't bring them.
+             uPortal-spring 5.17.5 did, and 5.17.9 doesn't.  Without them the portlet
+             doesn't start. -->
         <dependency>
             <groupId>antlr</groupId>
             <artifactId>antlr</artifactId>
