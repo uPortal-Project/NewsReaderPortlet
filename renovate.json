@@ -18,11 +18,6 @@
       "description": "Pinned to Hibernate 3.6.x. Hibernate 4+ needs Spring 5+; Hibernate 6+ additionally requires Jakarta EE and Java 17+. Fully disabled (not just allowedVersions) so that Renovate's org.hibernate -> org.hibernate.orm replacement PRs are also suppressed; the allowedVersions constraint alone does not gate replacement update-types."
     },
     {
-      "matchPackageNames": ["org.codehaus.plexus:plexus-archiver"],
-      "allowedVersions": "< 4.10.0",
-      "description": "plexus-archiver 4.10+ requires a newer commons-io (BoundedInputStream.builder()) than the one bundled with maven-war-plugin 3.4.0 (pinned by uportal-portlet-parent). Revisit once the parent bumps maven-war-plugin to 3.5.x+."
-    },
-    {
       "matchPackageNames": ["javax.servlet:javax.servlet-api"],
       "allowedVersions": "< 5.0",
       "description": "Servlet API 5+ is in the Jakarta EE namespace and incompatible with this portlet's javax.servlet imports. Runtime is Tomcat 8.5/9 (Servlet 3.1)."
